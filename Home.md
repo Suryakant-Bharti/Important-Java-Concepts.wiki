@@ -1,4 +1,5 @@
 Welcome to the Learn-Important-Programming-Concepts wiki!
+USING WIKI ONLY FOR TRACKING MY OWN PROGRESS!!!
 
 **NOTES STATUS :**
 ***
